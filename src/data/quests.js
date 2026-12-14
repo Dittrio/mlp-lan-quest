@@ -1,0 +1,18 @@
+export const QUESTS_POOL = [
+  { id:"collecteur",   name:"Collectionneur",        icon:"🗃️", desc:"Détenir 4 objets de types différents en même temps dans l'inventaire de l'équipe.", auto:false },
+  { id:"chasseur",     name:"Chasseur de Primes",    icon:"🎯", desc:"Tuer 5 monstres au total.", auto:false },
+  { id:"coup_grace",   name:"Le Coup de Grâce",      icon:"💥", desc:"Achever un monstre avec un joueur dans le bottom 3 du classement global.", auto:false },
+  { id:"haine_poule",  name:"Haine des Poules",      icon:"🐔", desc:"Tuer la poule de Zelda (un poulet spécifique désigné par le MJ).", auto:false },
+  { id:"gondor",       name:"Fils du Gondor !",       icon:"📯", desc:"Faire un discours digne d'Aragorn lorsque le boss final apparaît, ET donner le premier coup sur le boss final.", auto:false },
+  { id:"sacrifie",     name:"Le Sacrifié",            icon:"🩸", desc:"Avoir le joueur le moins glorieux du jeu pendant 2 sessions dans son équipe.", auto:false },
+  { id:"clemence",     name:"La Clémence",            icon:"🕊️", desc:"Renoncer publiquement à tuer un monstre pour aider une équipe en difficulté.", auto:false },
+  { id:"prophete",     name:"Le Prophète",            icon:"🔮", desc:"Annoncer publiquement quel monstre ton équipe va tuer — et réussir.", auto:false },
+  { id:"oppose",       name:"L'Opposé",               icon:"❄️", desc:"Tuer l'Élémentaire de Feu avec un Glaçon.", auto:false },
+  { id:"maths",        name:"Simple Maths",           icon:"🧮", desc:"Tuer un mini-boss sans aucune attaque dans le vide.", auto:false },
+  { id:"leeroy",       name:"Leeeroy Jenkins !",      icon:"💨", desc:"Une seule équipe tape un monstre et doit le tuer seule (aucune autre équipe ne le touche).", auto:false },
+  { id:"pyromane",     name:"Le Pyromane",            icon:"💥", desc:"Réussir le combo Bombe + Glaçon (coup critique) au moins une fois.", auto:false },
+  { id:"stratege",     name:"Le Stratège",            icon:"⚔️", desc:"Réussir le Coup de Maître (Dague + Ciblage prioritaire) au moins une fois.", auto:false },
+  { id:"heraut",       name:"Le Héraut",              icon:"📜", desc:"À chaque nouveau lieu, déclamer une proclamation théâtrale digne d'un crieur médiéval, avec emphase et solennité. Vote des gorilles.", auto:false },
+  { id:"regle_secrete",name:"Trouver la règle secrète",icon:"🕵️", desc:"Découvrir et utiliser la règle secrète du MJ.", auto:false, isMeta:true },
+  { id:"barde_quest",  name:"Le Barde",               icon:"🎶", desc:"Composer et réciter un court poème (6 vers) sur un boss que tu viens de tuer. Vote des gorilles.", auto:true, requiresClass:"barde" },
+];

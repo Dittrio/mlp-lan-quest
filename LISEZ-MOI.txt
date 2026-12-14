@@ -1,0 +1,52 @@
+╔════════════════════════════════════════════════╗
+║   LAN QUEST — Serveur multijoueur (v4)          ║
+╚════════════════════════════════════════════════╝
+
+━━━ INSTALLATION (une seule fois) ━━━
+1. Installez Node.js : https://nodejs.org (version "LTS")
+2. Double-cliquez sur LANCER.bat
+
+Ce dossier fonctionne HORS LIGNE : les composants necessaires sont
+deja inclus, aucun telechargement n'est requis le jour de la LAN.
+(Si le dossier "node_modules" venait a manquer, LANCER.bat le
+reinstallerait automatiquement — connexion internet requise dans ce
+cas uniquement.)
+
+━━━ LE JOUR DE LA LAN ━━━
+1. Double-cliquez sur LANCER.bat sur le PC serveur.
+2. La fenetre affiche les adresses, par exemple :
+      Joueurs:  http://192.168.1.42:3000
+      MJ:       http://192.168.1.42:3000/mj
+3. VOUS (MJ)   : ouvrez ".../mj" — mot de passe : GorilleMLP
+4. LA TELE     : ouvrez ".../tv" sur le PC relie a la television
+                 (affichage public, plein ecran conseille : touche F11)
+5. LES JOUEURS : ouvrent l'adresse SANS suffixe, sur leur ordinateur
+                 (ou telephone). Code : GORILLE, puis pseudo et classe.
+
+━━━ LES TROIS VUES ━━━
+• Joueurs  (…:3000)      Nouvelle interface 3 colonnes pensee pour PC :
+                         contexte a gauche, action au centre, equipe a droite.
+                         Se replie en 1 colonne sur telephone.
+• MJ       (…:3000/mj)   Votre tableau de bord complet.
+• Tele     (…:3000/tv)   Affichage public pour projeter le classement.
+
+━━━ COTE MJ — CE QUE VOUS POUVEZ FAIRE ━━━
+• Ajuster la gloire de chaque joueur : boutons −3 / −1 / +1 / +3.
+  (La gloire de l'equipe suit automatiquement. Depart : 10 par equipe.)
+• Tirer un evenement, ou faire un Reroll si celui-ci ne convient pas.
+• Evenement "Mais joue !" : chaque joueur entre son de d20 (obligatoire).
+  Sur un 20, une fenetre vous laisse choisir l'objet bonus a donner.
+• File d'actions : ajouter ou modifier l'action d'un joueur a la main
+  (utile si un joueur a un souci technique).
+• Voir les effets actifs (bombes, glacons, rages) et le resume du tour.
+• Podium a tout moment, et ceremonie de fin avec les recompenses.
+
+━━━ BON A SAVOIR ━━━
+• Sauvegarde automatique : si le PC redemarre, relancez LANCER.bat,
+  la partie reprend ou elle en etait.
+• Un joueur qui ferme son navigateur retrouve son personnage.
+• Tous les appareils sur le MEME reseau Wi-Fi / reseau local.
+• Si un appareil ne se connecte pas : autorisez Node.js dans le
+  pare-feu Windows, et utilisez bien l'adresse 192.168.x.x.
+
+Que les dieux marchent a vos cotes. ⚔️
