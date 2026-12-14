@@ -2,6 +2,7 @@
 
 Jeu multijoueur de table façon *Game Master* pour un événement LAN de 18 joueurs.
 Le MJ orchestre la partie depuis son écran ; les joueurs jouent depuis leur navigateur ; une vue « télé » affiche le spectacle pour toute la salle.
+J'avais accompagné le jeu également de modèle 3D libre d'accès sur Internet afin de donner un aspect physique durant la LAN
 
 ## Vue d'ensemble
 
